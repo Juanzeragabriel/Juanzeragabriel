@@ -11,9 +11,9 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.s
 ---
 
 ## Contato Whatsapp 
-<a href="https://wa.me/SEUNUMERO" target="_blank">
+<a href="https://wa.me/+5511958668852" target="_blank">
   <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
-</a> (11)958668852
+</a> 
 
 <!--
 **Juanzeragabriel/Juanzeragabriel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
